@@ -1,0 +1,39 @@
+# Segredos e variáveis locais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Mobile (futuro)
+node_modules/
+dist/
+build/
+.expo/
+
+# Bancos locais, áudios e logs
+*.db
+*.sqlite3
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.log
+
+# Certificados / chaves
+*.pem
+*.key
+credentials*.json
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
